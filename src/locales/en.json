@@ -1,0 +1,282 @@
+{
+  "common": {
+    "next": "Next",
+    "back": "Back",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "retry": "Retry",
+    "close": "Close",
+    "add": "Add",
+    "start_over": "Start Over"
+  },
+  "top": {
+    "title": "AI Moving Estimate",
+    "subtitle": "Photograph your room to auto-detect furniture & appliances",
+    "start_button": "Start Capture",
+    "description": "Use your smartphone camera to photograph a room, and AI will detect furniture and appliances to create a moving list."
+  },
+  "permission": {
+    "title": "Camera & Sensor Access",
+    "description": "Camera and device orientation sensor access is required for capture.",
+    "grant_button": "Grant Access",
+    "denied_title": "Access Denied",
+    "denied_description": "Camera or sensor access was denied. Please enable it in your browser settings.",
+    "unsupported_title": "Unsupported Browser",
+    "unsupported_description": "Your browser does not support camera or motion sensors. Please use iOS Safari / Chrome or Android Chrome."
+  },
+  "calibration": {
+    "title": "Set Up Capture Direction",
+    "instruction": "Stand in the center of the room and face the most distinctive wall.",
+    "step1": "Stand in the center of the room",
+    "step2": "Hold your phone upright at chest height",
+    "step3": "Face the wall and point the camera at it",
+    "wall_label": "Wall",
+    "start_button": "Start from this direction"
+  },
+  "capture": {
+    "corner_label": "Corner {corner} / 4",
+    "progress_label": "{current} / {total}",
+    "turn_front_right": "Turn to the front-right",
+    "turn_back_right": "Turn to the back-right",
+    "turn_back_left": "Turn to the back-left",
+    "turn_front_left": "Turn to the front-left",
+    "retake_button": "Retake",
+    "additional_button": "Additional Photos",
+    "analyze_button": "Start Analysis",
+    "additional_mode_title": "Additional Capture Mode",
+    "additional_count": "Additional: {count} / 16",
+    "shutter_button": "Capture",
+    "done_button": "Done",
+    "arrow_turn_right": "Turn right →",
+    "arrow_turn_left": "← Turn left",
+    "arrow_look_up": "↑ Look up",
+    "arrow_look_down": "Look down ↓"
+  },
+  "onboarding": {
+    "step1": "Stand in the center of the room",
+    "step2": "Hold your phone upright and face forward",
+    "step3": "Slowly rotate 360°. Align the ○ at the screen center with each ◎ shown on screen — a photo is taken automatically.",
+    "start_button": "Start Scan"
+  },
+  "loading": {
+    "title": "Analyzing...",
+    "description": "AI is identifying furniture and appliances. This may take up to 60 seconds.",
+    "elapsed": "Elapsed: {seconds}s"
+  },
+  "inventory": {
+    "title": "Inventory",
+    "section_furniture": "Furniture",
+    "section_appliance": "Appliances",
+    "section_other": "Other",
+    "size_pending_banner": "Select size for {count} item(s)",
+    "select_size": "Select size →",
+    "add_item": "Add Item",
+    "add_item_placeholder": "Enter item name",
+    "size_modal_title": "Select size for {name}",
+    "size_modal_unit": "Item {index}",
+    "items": {
+      "bed_double": "Bed (Double)",
+      "bed_semi_double": "Bed (Semi-double)",
+      "bed_single": "Bed (Single)",
+      "sofa_3seat": "Sofa (3-seater)",
+      "sofa_2seat": "Sofa (2-seater)",
+      "sofa_1seat": "Sofa (1-seater / Armchair)",
+      "cupboard": "Cupboard / Dish Cabinet",
+      "sideboard_tv_stand": "Sideboard / TV Stand",
+      "chest_small": "Chest of Drawers (Small)",
+      "chest_large": "Chest of Drawers (Large)",
+      "clothes_case": "Clothes Storage Case",
+      "bookshelf": "Bookshelf",
+      "dining_table": "Dining Table",
+      "living_table": "Living Room Table / Low Desk",
+      "kotatsu": "Kotatsu (Heated Table)",
+      "dresser": "Dresser",
+      "tv_under_40": "TV (Under 40\")",
+      "tv_over_40": "TV (40\" or Larger)",
+      "stereo": "Stereo System",
+      "pc": "Desktop PC",
+      "lighting": "Lighting Fixture",
+      "heater": "Stove / Heater",
+      "fridge_3door": "Refrigerator (3+ Doors)",
+      "fridge_2door": "Refrigerator (2 Doors)",
+      "microwave": "Microwave Oven",
+      "dryer": "Clothes Dryer",
+      "washer_vertical": "Washing Machine (Top-loading)",
+      "washer_drum": "Washing Machine (Front-loading)",
+      "aircon": "Air Conditioner",
+      "futon": "Futon",
+      "carpet": "Carpet / Rug",
+      "plant": "Houseplant",
+      "bicycle": "Bicycle",
+      "altar": "Buddhist Altar",
+      "motorbike_under_50cc": "Motorbike (Under 50cc)",
+      "piano": "Piano / Electronic Keyboard"
+    },
+    "start_hearing": "Start Interview"
+  },
+  "hearing": {
+    "title": "AI Quote Assistant",
+    "view_summary": "View Summary",
+    "force_complete": "Interview completed."
+  },
+  "hearing_intro": {
+    "title": "Moving Conditions Interview",
+    "description": "Thanks for confirming your furniture list. Next, our AI assistant will ask a few questions about moving conditions that can't be captured from photos.",
+    "topics_label": "What we'll ask about",
+    "topic1": "Your current building conditions",
+    "topic2": "Special items & furniture disassembly",
+    "topic3": "Destination building conditions",
+    "topic4": "Moving timeline & distance",
+    "start_button": "Start Interview",
+    "time_estimate": "Takes about 3-5 minutes"
+  },
+  "summary": {
+    "title": "Moving Quote Summary",
+    "room_3d": "Room 3D Scan",
+    "world_loading": "Generating 3D space...",
+    "world_loading_hint": "Usually takes 2-5 minutes",
+    "world_failed_title": "Could not generate 3D space",
+    "world_failed_hint": "Other information is still available",
+    "world_failed_details": "Show details",
+    "world_view_3d": "View room in 3D",
+    "world_view_3d_hint": "Tap to open in a new tab",
+    "world_splat_loading": "Loading 3D space...",
+    "world_splat_load_failed": "Could not load the 3D space",
+    "world_splat_hint": "Drag to look around, pinch to zoom",
+    "inventory": "Furniture & Appliance Inventory",
+    "no_items": "No items detected",
+    "origin_building": "Current Residence",
+    "destination_building": "New Residence",
+    "special_items": "Special Items",
+    "moving_conditions": "Moving Conditions",
+    "building_type": "Building Type",
+    "floor": "Floor",
+    "elevator": "Elevator",
+    "carry_out_route": "Carry-out Route",
+    "truck_parking": "Truck Parking",
+    "heavy_items": "Heavy / Special Items",
+    "aircon_removal": "AC Removal",
+    "disassembly": "Furniture Disassembly",
+    "preferred_date": "Preferred Date",
+    "distance": "Distance",
+    "none": "None",
+    "not_confirmed": "Not confirmed",
+    "value_separator": ", ",
+    "values": {
+      "origin_building_type": {
+        "apartment": "Apartment / Condo",
+        "condo": "Apartment / Condo",
+        "detached_house": "Detached house",
+        "undecided": "Undecided",
+        "n/a": "—"
+      },
+      "destination_building_type": {
+        "apartment": "Apartment / Condo",
+        "condo": "Apartment / Condo",
+        "detached_house": "Detached house",
+        "undecided": "Undecided",
+        "n/a": "—"
+      },
+      "origin_floor": {
+        "1": "1st floor",
+        "2-3": "2nd–3rd floor",
+        "4-6": "4th–6th floor",
+        "7+": "7th floor or higher",
+        "n/a": "—"
+      },
+      "destination_floor": {
+        "1": "1st floor",
+        "2-3": "2nd–3rd floor",
+        "4-6": "4th–6th floor",
+        "7+": "7th floor or higher",
+        "n/a": "—"
+      },
+      "origin_elevator": {
+        "yes": "Available",
+        "small": "Available (small)",
+        "no": "Not available",
+        "n/a": "—"
+      },
+      "origin_carry_out_route": {
+        "flat_no_issues": "Flat, no issues",
+        "stairs": "Stairs",
+        "narrow_corridor": "Narrow corridor",
+        "narrow": "Narrow corridor",
+        "long_distance": "Long distance",
+        "elevator": "Via elevator",
+        "other": "Other",
+        "n/a": "—"
+      },
+      "origin_truck_parking": {
+        "in_front": "In front of building",
+        "nearby": "Nearby lot",
+        "nearby_lot": "Nearby lot",
+        "street_only": "Street only",
+        "difficult": "Difficult",
+        "unknown": "Not sure",
+        "n/a": "—"
+      },
+      "special_heavy_items": {
+        "none": "None",
+        "piano": "Piano",
+        "safe": "Safe",
+        "aquarium": "Aquarium",
+        "large_plants": "Large plants",
+        "motorcycle": "Motorcycle",
+        "other": "Other"
+      },
+      "aircon_removal": {
+        "none": "None",
+        "yes": "Required",
+        "no": "Not required",
+        "removal_only": "Removal only",
+        "installation_only": "Installation only",
+        "both": "Removal and installation"
+      },
+      "disassembly_furniture": {
+        "none": "None",
+        "yes": "Required",
+        "no": "Not required",
+        "bed": "Bed",
+        "wardrobe": "Large wardrobe",
+        "desk": "System desk",
+        "other": "Other"
+      },
+      "preferred_date": {
+        "within_1_week": "Within 1 week",
+        "within_2_weeks": "Within 2 weeks",
+        "within_1_month": "Within 1 month",
+        "within_3_months": "Within 3 months",
+        "over_3_months": "More than 3 months away",
+        "undecided": "Undecided"
+      },
+      "moving_distance": {
+        "same_city": "Same city",
+        "same_prefecture": "Same prefecture",
+        "different_prefecture": "Different prefecture",
+        "long_distance": "Long distance",
+        "undecided": "Undecided"
+      }
+    },
+    "common_values": {
+      "yes": "Available",
+      "no": "Not available",
+      "none": "None",
+      "undecided": "Undecided",
+      "other": "Other",
+      "unknown": "Not sure",
+      "n/a": "—"
+    }
+  },
+  "errors": {
+    "analyze_failed": "Analysis failed. Please try again.",
+    "network_error": "A network error occurred. Please check your connection.",
+    "timeout": "The request timed out. Please try again.",
+    "image_too_large": "Total image size exceeds the limit. Please reduce the number of photos.",
+    "compress_warning": "Images were re-compressed at lower quality due to size constraints."
+  },
+  "orientation_warning": {
+    "title": "Please rotate to portrait",
+    "description": "This app is designed for portrait (vertical) orientation only."
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "common": {
+    "next": "次へ",
+    "back": "戻る",
+    "cancel": "キャンセル",
+    "confirm": "確定",
+    "retry": "再試行",
+    "close": "閉じる",
+    "add": "追加",
+    "start_over": "最初からやり直す"
+  },
+  "top": {
+    "title": "引っ越しAI見積り",
+    "subtitle": "部屋を撮影して家具・家電を自動判定",
+    "start_button": "撮影開始",
+    "description": "スマートフォンのカメラで部屋を撮影すると、AIが家具・家電を検出して引っ越しリストを作成します。"
+  },
+  "permission": {
+    "title": "カメラとセンサーの許可",
+    "description": "撮影にはカメラとデバイスの向きセンサーへのアクセスが必要です。",
+    "grant_button": "許可する",
+    "denied_title": "アクセスが拒否されました",
+    "denied_description": "カメラまたはセンサーへのアクセスが拒否されました。ブラウザの設定から許可してください。",
+    "unsupported_title": "非対応ブラウザ",
+    "unsupported_description": "お使いのブラウザはカメラまたはモーションセンサーに対応していません。iOS Safari / Chrome または Android Chrome をご利用ください。"
+  },
+  "calibration": {
+    "title": "撮影方向のセットアップ",
+    "instruction": "部屋の中央に立ち、最も特徴的な壁を正面に向いてください。",
+    "step1": "部屋の中央に立つ",
+    "step2": "スマホを胸の前で縦に持つ",
+    "step3": "壁に対して正面に立ちカメラを向ける",
+    "wall_label": "壁",
+    "start_button": "この向きで開始"
+  },
+  "capture": {
+    "corner_label": "角 {corner} / 4",
+    "progress_label": "{current} / {total}",
+    "turn_front_right": "右前方を向いてください",
+    "turn_back_right": "右後方を向いてください",
+    "turn_back_left": "左後方を向いてください",
+    "turn_front_left": "左前方を向いてください",
+    "retake_button": "撮り直す",
+    "additional_button": "追加撮影",
+    "analyze_button": "判定開始",
+    "additional_mode_title": "追加撮影モード",
+    "additional_count": "追加: {count} / 16",
+    "shutter_button": "撮影",
+    "done_button": "完了",
+    "arrow_turn_right": "右を向いて →",
+    "arrow_turn_left": "← 左を向いて",
+    "arrow_look_up": "↑ 上を向いて",
+    "arrow_look_down": "下を向いて ↓"
+  },
+  "onboarding": {
+    "step1": "部屋の中央に立ってください",
+    "step2": "スマホを縦に持ち、正面を向いてください",
+    "step3": "ゆっくり360°回転してください。画面中央に表示される◯を画面に映る◎に合わせると自動で撮影されます。",
+    "start_button": "スキャン開始"
+  },
+  "loading": {
+    "title": "判定中...",
+    "description": "AIが家具・家電を判定しています。処理には最大60秒かかります。",
+    "elapsed": "経過時間: {seconds}秒"
+  },
+  "inventory": {
+    "title": "インベントリ",
+    "section_furniture": "家具",
+    "section_appliance": "家電",
+    "section_other": "その他",
+    "size_pending_banner": "{count}件のサイズを選択してください",
+    "select_size": "サイズを選択 →",
+    "add_item": "品目を追加",
+    "add_item_placeholder": "品目名を入力",
+    "size_modal_title": "{name}のサイズを選択",
+    "size_modal_unit": "{index}つ目",
+    "items": {
+      "bed_double": "ベッド（ダブル）",
+      "bed_semi_double": "ベッド（セミダブル）",
+      "bed_single": "ベッド（シングル）",
+      "sofa_3seat": "ソファー（3人掛け）",
+      "sofa_2seat": "ソファー（2人掛け）",
+      "sofa_1seat": "ソファー（1人掛け）",
+      "cupboard": "食器棚",
+      "sideboard_tv_stand": "サイドボード / テレビ台",
+      "chest_small": "タンス（小）",
+      "chest_large": "タンス（大）",
+      "clothes_case": "衣装ケース",
+      "bookshelf": "本棚",
+      "dining_table": "ダイニングテーブル",
+      "living_table": "リビングテーブル / ローデスク",
+      "kotatsu": "こたつ",
+      "dresser": "ドレッサー",
+      "tv_under_40": "テレビ（40インチ未満）",
+      "tv_over_40": "テレビ（40インチ以上）",
+      "stereo": "ステレオ / コンポ",
+      "pc": "パソコン（デスクトップ）",
+      "lighting": "照明器具",
+      "heater": "ストーブ / ヒーター",
+      "fridge_3door": "冷蔵庫（3ドア以上）",
+      "fridge_2door": "冷蔵庫（2ドア）",
+      "microwave": "電子レンジ",
+      "dryer": "乾燥機",
+      "washer_vertical": "洗濯機（縦型）",
+      "washer_drum": "洗濯機（ドラム式）",
+      "aircon": "エアコン",
+      "futon": "布団",
+      "carpet": "カーペット / ラグ",
+      "plant": "観葉植物",
+      "bicycle": "自転車",
+      "altar": "仏壇",
+      "motorbike_under_50cc": "原付バイク（50cc未満）",
+      "piano": "ピアノ / 電子ピアノ"
+    },
+    "start_hearing": "ヒアリング開始"
+  },
+  "hearing": {
+    "title": "AI見積アシスタント",
+    "view_summary": "サマリーを見る",
+    "force_complete": "ヒアリングを終了しました。"
+  },
+  "hearing_intro": {
+    "title": "引っ越し条件のヒアリング",
+    "description": "家具リストの確認ありがとうございました。次に、写真では分からない引っ越し条件について、AIアシスタントがいくつかお聞きします。",
+    "topics_label": "お聞きする内容",
+    "topic1": "現在のお住まいの建物条件",
+    "topic2": "特殊な荷物・分解が必要な家具",
+    "topic3": "引っ越し先の建物条件",
+    "topic4": "引っ越しの時期・距離",
+    "start_button": "ヒアリングを始める",
+    "time_estimate": "所要時間：約3〜5分"
+  },
+  "summary": {
+    "title": "見積もり情報サマリー",
+    "room_3d": "撮影した部屋の3D空間",
+    "world_loading": "3D空間を生成中...",
+    "world_loading_hint": "通常2〜5分で完了します",
+    "world_failed_title": "3D空間を生成できませんでした",
+    "world_failed_hint": "他の情報はご確認いただけます",
+    "world_failed_details": "詳細を表示",
+    "world_view_3d": "3D空間で部屋を確認",
+    "world_view_3d_hint": "タップして新しいタブで開きます",
+    "world_splat_loading": "3D空間を読み込み中...",
+    "world_splat_load_failed": "3D空間を読み込めませんでした",
+    "world_splat_hint": "ドラッグで見回し・ピンチでズーム",
+    "inventory": "家具・家電インベントリ",
+    "no_items": "検出された品目はありません",
+    "origin_building": "旧居",
+    "destination_building": "新居",
+    "special_items": "特殊事項",
+    "moving_conditions": "引っ越し条件",
+    "building_type": "建物種別",
+    "floor": "階数",
+    "elevator": "エレベーター",
+    "carry_out_route": "搬出経路",
+    "truck_parking": "トラック駐車",
+    "heavy_items": "特殊な荷物",
+    "aircon_removal": "エアコン取り外し",
+    "disassembly": "分解が必要な家具",
+    "preferred_date": "希望日",
+    "distance": "距離",
+    "none": "なし",
+    "not_confirmed": "未確認",
+    "value_separator": "、",
+    "values": {
+      "origin_building_type": {
+        "apartment": "マンション / アパート",
+        "condo": "マンション / アパート",
+        "detached_house": "戸建て",
+        "undecided": "未定",
+        "n/a": "—"
+      },
+      "destination_building_type": {
+        "apartment": "マンション / アパート",
+        "condo": "マンション / アパート",
+        "detached_house": "戸建て",
+        "undecided": "未定",
+        "n/a": "—"
+      },
+      "origin_floor": {
+        "1": "1階",
+        "2-3": "2〜3階",
+        "4-6": "4〜6階",
+        "7+": "7階以上",
+        "n/a": "—"
+      },
+      "destination_floor": {
+        "1": "1階",
+        "2-3": "2〜3階",
+        "4-6": "4〜6階",
+        "7+": "7階以上",
+        "n/a": "—"
+      },
+      "origin_elevator": {
+        "yes": "あり",
+        "small": "あり（小型）",
+        "no": "なし",
+        "n/a": "—"
+      },
+      "origin_carry_out_route": {
+        "flat_no_issues": "平坦・問題なし",
+        "stairs": "階段あり",
+        "narrow_corridor": "狭い通路あり",
+        "narrow": "狭い通路あり",
+        "long_distance": "距離が長い",
+        "elevator": "エレベーター使用",
+        "other": "その他",
+        "n/a": "—"
+      },
+      "origin_truck_parking": {
+        "in_front": "建物前に駐車可",
+        "nearby": "近隣の駐車場利用",
+        "nearby_lot": "近隣の駐車場利用",
+        "street_only": "路上のみ",
+        "difficult": "駐車困難",
+        "unknown": "わからない",
+        "n/a": "—"
+      },
+      "special_heavy_items": {
+        "none": "なし",
+        "piano": "ピアノ",
+        "safe": "金庫",
+        "aquarium": "水槽",
+        "large_plants": "大型植物",
+        "motorcycle": "バイク",
+        "other": "その他"
+      },
+      "aircon_removal": {
+        "none": "なし",
+        "yes": "必要",
+        "no": "不要",
+        "removal_only": "取り外しのみ",
+        "installation_only": "取り付けのみ",
+        "both": "取り外し・取り付け両方"
+      },
+      "disassembly_furniture": {
+        "none": "なし",
+        "yes": "必要",
+        "no": "不要",
+        "bed": "ベッド",
+        "wardrobe": "大型タンス",
+        "desk": "システムデスク",
+        "other": "その他"
+      },
+      "preferred_date": {
+        "within_1_week": "1週間以内",
+        "within_2_weeks": "2週間以内",
+        "within_1_month": "1ヶ月以内",
+        "within_3_months": "3ヶ月以内",
+        "over_3_months": "3ヶ月以上先",
+        "undecided": "未定"
+      },
+      "moving_distance": {
+        "same_city": "同一市内",
+        "same_prefecture": "同一県内",
+        "different_prefecture": "他県",
+        "long_distance": "長距離",
+        "undecided": "未定"
+      }
+    },
+    "common_values": {
+      "yes": "あり",
+      "no": "なし",
+      "none": "なし",
+      "undecided": "未定",
+      "other": "その他",
+      "unknown": "わからない",
+      "n/a": "—"
+    }
+  },
+  "errors": {
+    "analyze_failed": "判定に失敗しました。もう一度お試しください。",
+    "network_error": "ネットワークエラーが発生しました。接続を確認してください。",
+    "timeout": "処理がタイムアウトしました。もう一度お試しください。",
+    "image_too_large": "画像サイズが上限を超えています。画像数を減らしてください。",
+    "compress_warning": "画像サイズが大きいため、画質を下げて再圧縮しました。"
+  },
+  "orientation_warning": {
+    "title": "端末を縦向きにしてください",
+    "description": "このアプリは縦向き（ポートレート）専用です。"
+  }
+}
